@@ -1,0 +1,13 @@
+datasets
+huggingface_hub
+pandas
+spacy
+requests
+scikit-learn
+transformers
+torch
+python-dotenv
+matplotlib
+seaborn
+ipykernel
+sacrebleu
